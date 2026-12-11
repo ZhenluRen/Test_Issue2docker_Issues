@@ -7,9 +7,7 @@ body:
     attributes:
       value: |
         Thank you for taking the time to report an issue!
-        
         Please use this form if pyGIMLi imports successfully but doesn't behave as expected.
-        
         If you encounter an installation or import error, please use the Installation or Import Issue template instead.
 
   - type: textarea
