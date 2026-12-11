@@ -36,6 +36,7 @@ body:
       label: Python version
       description: Provide the output of `python --version`, if available.
       placeholder: "e.g. 3.12.16"
+      required: true
 
   - type: input
     id: pygimli-version
@@ -43,6 +44,7 @@ body:
       label: Intended pyGIMLi version
       description: Specify the pyGIMLi version you attempted to install or use.
       placeholder: "e.g. 1.5.5, 1.6.1, latest, or Git commit"
+      required: true
 
   - type: dropdown
     id: way-of-installation
@@ -105,7 +107,6 @@ body:
       label: Actual behavior and output
       description: Provide the complete error output, traceback, or relevant screenshots.
     validations:
-      required: true
 
   - type: markdown
     attributes:
