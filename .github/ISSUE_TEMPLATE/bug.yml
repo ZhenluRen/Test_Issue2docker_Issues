@@ -1,4 +1,4 @@
-name: Bug Report
+name: name: Bug Report
 description: Report a problem when pyGIMLi can be imported successfully.
 labels: ["bug"]
 
@@ -7,25 +7,21 @@ body:
     attributes:
       value: |
         Thank you for taking the time to report an issue!
-
-        Please use this form if pyGIMLi can be imported successfully
-        but does not behave as expected.
-
-        If you encounter an installation or import error, please use
-        the Installation or Import Issue template instead.
+        
+        Please use this form if pyGIMLi imports successfully but doesn't behave as expected.
+        
+        If you encounter an installation or import error, please use the Installation or Import Issue template instead.
 
   - type: textarea
     id: environment-report
     attributes:
       label: Your environment
       description: |
-        Please run the following command in the environment where
-        the problem occurs and paste the complete output below.
+        Please run the following command in the environment where the problem occurs and paste the complete output below.
 
         `python -c "import pygimli as pg; print(pg.Report())"`
 
-        If the report itself fails, provide the error output instead
-        and specify your environment in the additional information field.
+        If the report itself fails, provide the error output instead and specify your environment in the additional information field.
       render: shell
     validations:
       required: true
@@ -54,9 +50,7 @@ body:
     attributes:
       label: Additional information on the environment
       description: |
-        Provide any relevant information not included in your Scooby
-        Report, such as installation commands, source repository URL,
-        local source modifications, or additional dependencies.
+        Provide any relevant information not included in your Scooby Report, such as installation commands, source repository URL, local source modifications, or additional dependencies.
       render: text
     validations:
       required: false
@@ -88,8 +82,7 @@ body:
     attributes:
       label: Code to reproduce the issue
       description: |
-        Please provide a minimal reproducible example of the issue.
-        Alternatively, attach your code as a file in the field below.
+        Please provide a minimal reproducible example of the issue. Alternatively, attach your code as a file in the field below.
       render: python
     validations:
       required: false
@@ -99,9 +92,7 @@ body:
     attributes:
       label: Additional data to reproduce the issue
       description: |
-        Provide any additional files or information required to
-        reproduce the issue, such as data files, Python scripts,
-        or additional dependencies.
+        Provide any additional files or information required to reproduce the issue, such as data files, Python scripts, or additional dependencies.
     validations:
       required: false
 
@@ -119,8 +110,6 @@ body:
     attributes:
       label: Actual behavior and output
       description: |
-        Describe what actually happened and provide any relevant
-        output, error messages, tracebacks, figures, or screenshots.
-        You can also attach output files or images.
+        Describe what actually happened and provide any relevant output, error messages, tracebacks, figures, or screenshots. You can also attach output files or images.
     validations:
       required: false
