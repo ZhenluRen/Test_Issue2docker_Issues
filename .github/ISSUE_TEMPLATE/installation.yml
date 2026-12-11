@@ -6,16 +6,28 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please use this form if you cannot install, update or import pyGIMLi successfully.
+        Thank you for reporting an issue!
+
+        Please use this form if you encounter problems installing, updating, or importing pyGIMLi, or if `pg.Report()` fails to generate a complete environment report.
+
+        Otherwise, please use the **Code or Runtime Issue** template instead.
+
+  - type: markdown
+    attributes:
+      value: |
+        &nbsp;
+
+        ## 1. Environment
 
   - type: dropdown
     id: os
     attributes:
       label: Operating System
+      description: Select your operating system.
       options:
         - Windows
-        - macOS
         - Linux
+        - macOS
         - Other
     validations:
       required: true
@@ -24,24 +36,21 @@ body:
     id: python-version
     attributes:
       label: Python version
-      description: Output of `python --version`, if available.
+      description: Provide the output of `python --version`, if available.
       placeholder: "e.g. 3.12.16"
-    validations:
-      required: false
 
   - type: input
     id: pygimli-version
     attributes:
       label: Intended pyGIMLi version
-      description: Which version were you trying to install?
-      placeholder: "e.g. 1.6.1, latest, or Git commit"
-    validations:
-      required: false
+      description: Specify the pyGIMLi version you attempted to install or use.
+      placeholder: "e.g. 1.5.5, 1.6.1, latest, or Git commit"
 
   - type: dropdown
     id: way-of-installation
     attributes:
       label: Way of installation
+      description: Select your installation method, if known.
       options:
         - pip
         - conda
@@ -50,25 +59,35 @@ body:
         - Pixi (PyPI)
         - Source installation
         - Other
+        - Unknown
     validations:
       required: true
 
   - type: textarea
-    id: installation-commands
+    id: environment-additional
     attributes:
-      label: Installation commands
-      description: |
-        Provide the exact commands used to create the environment and install pyGIMLi.
-      render: shell
-    validations:
-      required: true
+      label: Additional information on the environment
+      description: Provide any relevant information, such as the environment manager, pgcore version, source repository URL, or additional dependencies.
+      render: text
 
-  - type: textarea
-    id: error-output
+  - type: markdown
     attributes:
-      label: Error message
-      description: Please provide the complete error output.
-      render: shell
+      value: |
+        &nbsp;
+
+        ## 2. Problem
+
+  - type: dropdown
+    id: failure-stage
+    attributes:
+      label: Where does the issue occur?
+      options:
+        - Environment creation
+        - Package installation
+        - Package update
+        - Importing pyGIMLi
+        - Generating the Scooby Report
+        - Other
     validations:
       required: true
 
@@ -76,15 +95,35 @@ body:
     id: problem-description
     attributes:
       label: Problem description
-      description: Describe when and how the problem occurs.
+      description: Describe the issue.
+      render: text
     validations:
-      required: False
+      required: true
 
   - type: textarea
-    id: environment-additional
+    id: actual-output
     attributes:
-      label: Additional information on the environment
-      description: |
-        Provide any additional information, such as the environment manager, package dependencies or environment configuration files.
+      label: Actual behavior and output
+      description: Provide the complete error output, traceback, or relevant screenshots.
     validations:
-      required: false
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        &nbsp;
+
+        ## 3. Reproduction
+
+  - type: textarea
+    id: installation-commands
+    attributes:
+      label: Installation commands
+      description: Provide the commands used to create the environment, install or update pyGIMLi, and reproduce the issue, if available.
+      render: shell
+
+  - type: textarea
+    id: reproduce-data
+    attributes:
+      label: Additional files
+      description: Attach any relevant environment configuration files, installation logs, or other resources required to reproduce the issue.
