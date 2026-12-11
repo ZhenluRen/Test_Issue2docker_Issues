@@ -1,0 +1,93 @@
+name: Installation or Import Issue
+description: Report a problem installing, updating or importing pyGIMLi.
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use this form if you cannot install, update or import
+        pyGIMLi successfully.
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: python-version
+    attributes:
+      label: Python version
+      description: Output of `python --version`, if available.
+      placeholder: "e.g. 3.12.16"
+    validations:
+      required: false
+
+  - type: input
+    id: pygimli-version
+    attributes:
+      label: Intended pyGIMLi version
+      description: Which version were you trying to install?
+      placeholder: "e.g. 1.6.1, latest, or Git commit"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: way-of-installation
+    attributes:
+      label: Way of installation
+      options:
+        - pip
+        - conda
+        - uv
+        - Pixi (Conda)
+        - Pixi (PyPI)
+        - Source installation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: installation-commands
+    attributes:
+      label: Installation commands
+      description: |
+        Provide the exact commands used to create the environment
+        and install pyGIMLi.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: error-output
+    attributes:
+      label: Error message
+      description: Please provide the complete error output.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: Problem description
+      description: Describe when and how the problem occurs.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment-additional
+    attributes:
+      label: Additional information on the environment
+      description: |
+        Provide any additional information, such as the environment
+        manager, package dependencies or environment configuration files.
+    validations:
+      required: false
