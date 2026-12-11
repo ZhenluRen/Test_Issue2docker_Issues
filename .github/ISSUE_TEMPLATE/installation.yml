@@ -80,7 +80,7 @@ body:
       label: Problem description
       description: Describe when and how the problem occurs.
     validations:
-      required: true
+      required: False
 
   - type: textarea
     id: environment-additional
