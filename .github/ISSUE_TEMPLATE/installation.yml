@@ -14,6 +14,7 @@ body:
     attributes:
       value: |
         &nbsp;
+
         ## 1. Environment
 
   - type: dropdown
@@ -34,8 +35,9 @@ body:
     id: python-version
     attributes:
       label: Python version
-      description: Provide the output of `python --version`, if available.
+      description: Provide the output of `python --version`, or enter Unknown if unavailable.
       placeholder: "e.g. 3.12.16"
+    validations:
       required: true
 
   - type: input
@@ -44,6 +46,7 @@ body:
       label: Intended pyGIMLi version
       description: Specify the pyGIMLi version you attempted to install or use.
       placeholder: "e.g. 1.5.5, 1.6.1, latest, or Git commit"
+    validations:
       required: true
 
   - type: dropdown
@@ -63,7 +66,7 @@ body:
       default: 0
     validations:
       required: true
-      
+
   - type: textarea
     id: environment-additional
     attributes:
@@ -107,6 +110,7 @@ body:
       label: Actual behavior and output
       description: Provide the complete error output, traceback, or relevant screenshots.
     validations:
+      required: true
 
   - type: markdown
     attributes:
