@@ -87,8 +87,9 @@ body:
       label: Where does the issue occur?
       options:
         - Environment creation
-        - Package installation
-        - Package update
+        - pyGIMLi installation
+        - pyGIMLi update
+        - Dependency or version conflict with other packages
         - Importing pyGIMLi
         - Generating the Scooby Report
         - Other
@@ -109,8 +110,7 @@ body:
     attributes:
       label: Actual behavior and output
       description: Provide the complete error output, traceback, or relevant screenshots.
-    validations:
-      required: true
+
 
   - type: markdown
     attributes:
