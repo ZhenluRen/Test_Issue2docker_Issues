@@ -1,4 +1,4 @@
-name: name: Bug Report
+name: Code or Runtime Issue
 description: Report a problem when pyGIMLi can be imported successfully.
 labels: ["bug"]
 
