@@ -6,8 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please use this form if you cannot install, update or import
-        pyGIMLi successfully.
+        Please use this form if you cannot install, update or import pyGIMLi successfully.
 
   - type: dropdown
     id: os
@@ -59,8 +58,7 @@ body:
     attributes:
       label: Installation commands
       description: |
-        Provide the exact commands used to create the environment
-        and install pyGIMLi.
+        Provide the exact commands used to create the environment and install pyGIMLi.
       render: shell
     validations:
       required: true
@@ -87,7 +85,6 @@ body:
     attributes:
       label: Additional information on the environment
       description: |
-        Provide any additional information, such as the environment
-        manager, package dependencies or environment configuration files.
+        Provide any additional information, such as the environment manager, package dependencies or environment configuration files.
     validations:
       required: false
