@@ -10,8 +10,6 @@ body:
 
         Please use this form if you encounter problems installing, updating, or importing pyGIMLi, or if `pg.Report()` fails to generate a complete environment report.
 
-        Otherwise, please use the **Code or Runtime Issue** template instead.
-
   - type: markdown
     attributes:
       value: |
