@@ -1,5 +1,5 @@
-name: Installation or Import Issue
-description: Report a problem installing, updating or importing pyGIMLi.
+name: Installation or Environment Issue
+description: Report problems with installing, updating, importing pyGIMLi, or generating an environment report.
 labels: ["bug"]
 
 body:
