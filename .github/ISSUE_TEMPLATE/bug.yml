@@ -7,6 +7,7 @@ body:
     attributes:
       value: |
         Thank you for reporting an issue!
+        
         For installation or import errors, please use the **Installation or Import Issue** template instead.
 
   - type: markdown
@@ -22,7 +23,6 @@ body:
 
         `python -c "import pygimli as pg; print(pg.Report())"`
 
-        If the Report fails, provide the error output and specify your environment below.
       render: shell
     validations:
       required: true
