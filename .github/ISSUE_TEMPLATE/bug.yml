@@ -14,7 +14,10 @@ body:
 
   - type: markdown
     attributes:
-      value: "## 1. Environment"
+      value: |
+        &nbsp;
+
+        ## 1. Environment
 
   - type: textarea
     id: environment-report
@@ -52,7 +55,10 @@ body:
 
   - type: markdown
     attributes:
-      value: "## 2. Problem"
+      value: |
+        &nbsp;
+
+        ## 2. Problem
 
   - type: textarea
     id: problem-description
@@ -78,7 +84,10 @@ body:
 
   - type: markdown
     attributes:
-      value: "## 3. Reproduction"
+      value: |
+        &nbsp;
+
+        ## 3. Reproduction
 
   - type: textarea
     id: reproduce-steps
