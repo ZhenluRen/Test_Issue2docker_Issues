@@ -7,8 +7,10 @@ body:
     attributes:
       value: |
         Thank you for reporting an issue!
-        
-        For installation or import errors, please use the **Installation or Import Issue** template instead.
+
+        Please use this form if pyGIMLi can be imported successfully and `pg.Report()` can generate a complete environment report.
+
+        Otherwise, please use the **Installation or Environment Issue** template instead.
 
   - type: markdown
     attributes:
@@ -19,10 +21,9 @@ body:
     attributes:
       label: Your environment
       description: |
-        Run the following command in your affected environment and paste the complete output.
+        Run the following command in the environment where the issue occurs and paste the complete Scooby Report below.
 
         `python -c "import pygimli as pg; print(pg.Report())"`
-
       render: shell
     validations:
       required: true
