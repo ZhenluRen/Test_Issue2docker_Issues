@@ -35,7 +35,7 @@ body:
     id: way-of-installation
     attributes:
       label: Way of installation
-      description: Only fill this in if the installation method is missing from your Report.
+      description: Select your installation method if known.
       options:
         - pip
         - conda
