@@ -24,9 +24,9 @@ body:
     attributes:
       label: Your environment
       description: |
-        Run the following command in the environment where the issue occurs and paste the complete Scooby Report below.
-
-        `python -c "import pygimli as pg; print(pg.Report())"`
+          Run the following command in your terminal after activating your Python environment and paste the complete Scooby Report below.
+        
+          `python -c "import pygimli as pg; print(pg.Report())"`
       render: shell
     validations:
       required: true
