@@ -1,25 +1,81 @@
 name: Code or Runtime Issue
-description: Report a problem when pyGIMLi can be imported successfully.
+description: Report a problem when pyGIMLi can be imported successfully but does not behave as expected.
 labels: ["bug"]
 
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for taking the time to report an issue!
-        Please use this form if pyGIMLi imports successfully but doesn't behave as expected.
-        If you encounter an installation or import error, please use the Installation or Import Issue template instead.
+        Thank you for reporting an issue!
+
+        For installation or import errors, please use the **Installation or Import Issue** template instead.
+
+        ## 1. Problem
+
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: Problem description
+      description: Describe the issue.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe what you expected to happen.
+      render: text
+
+  - type: textarea
+    id: actual-output
+    attributes:
+      label: Actual behavior and output
+      description: Describe what actually happened. Include relevant output, error messages, tracebacks, or screenshots.
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        ## 2. Reproduction
+
+  - type: textarea
+    id: reproduce-steps
+    attributes:
+      label: Steps to reproduce the issue
+      description: Describe the steps necessary to reproduce the issue.
+      render: text
+
+  - type: textarea
+    id: reproduce-code
+    attributes:
+      label: Code to reproduce the issue
+      description: Provide a minimal reproducible example or attach your code in the field below.
+      render: python
+
+  - type: textarea
+    id: reproduce-data
+    attributes:
+      label: Additional data to reproduce the issue
+      description: Attach any code, data files, or other resources required to reproduce the issue.
+
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        ## 3. Environment
 
   - type: textarea
     id: environment-report
     attributes:
       label: Your environment
       description: |
-        Please run the following command in the environment where the problem occurs and paste the complete output below.
+        Run the following command in your affected environment and paste the complete output.
 
         `python -c "import pygimli as pg; print(pg.Report())"`
 
-        If the report itself fails, provide the error output instead and specify your environment in the additional information field.
+        If the Report fails, provide the error output and specify your environment below.
       render: shell
     validations:
       required: true
@@ -28,9 +84,7 @@ body:
     id: way-of-installation
     attributes:
       label: Way of installation
-      description: |
-        Please provide this information only if the installation
-        method is not included in your Scooby Report.
+      description: Only fill this in if the installation method is missing from your Report.
       options:
         - pip
         - conda
@@ -40,74 +94,10 @@ body:
         - Source installation
         - Other
         - Unknown
-    validations:
-      required: false
 
   - type: textarea
     id: environment-additional
     attributes:
       label: Additional information on the environment
-      description: |
-        Provide any relevant information not included in your Scooby Report, such as installation commands, source repository URL, local source modifications, or additional dependencies.
+      description: Provide information missing from the Report, such as installation commands, source repository URLs, local modifications, or additional dependencies.
       render: text
-    validations:
-      required: false
-
-  - type: textarea
-    id: problem-description
-    attributes:
-      label: Problem description
-      description: Please provide a clear description of the issue.
-      render: text
-    validations:
-      required: true
-
-  - type: markdown
-    attributes:
-      value: "### Reproducing the issue"
-
-  - type: textarea
-    id: reproduce-steps
-    attributes:
-      label: Steps to reproduce the issue
-      description: Describe the steps necessary to reproduce the issue.
-      render: text
-    validations:
-      required: false
-
-  - type: textarea
-    id: reproduce-code
-    attributes:
-      label: Code to reproduce the issue
-      description: |
-        Please provide a minimal reproducible example of the issue. Alternatively, attach your code as a file in the field below.
-      render: python
-    validations:
-      required: false
-
-  - type: textarea
-    id: reproduce-data
-    attributes:
-      label: Additional data to reproduce the issue
-      description: |
-        Provide any additional files or information required to reproduce the issue, such as data files, Python scripts, or additional dependencies.
-    validations:
-      required: false
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: Expected behavior
-      description: Describe what you expected to happen.
-      render: text
-    validations:
-      required: false
-
-  - type: textarea
-    id: actual-output
-    attributes:
-      label: Actual behavior and output
-      description: |
-        Describe what actually happened and provide any relevant output, error messages, tracebacks, figures, or screenshots. You can also attach output files or images.
-    validations:
-      required: false
