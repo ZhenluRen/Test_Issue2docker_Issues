@@ -22,7 +22,6 @@ body:
       label: Operating System
       description: Select your operating system.
       options:
-        - None
         - Windows
         - Linux
         - macOS
@@ -51,7 +50,6 @@ body:
       label: Way of installation
       description: Select your installation method, if known.
       options:
-        - None
         - pip
         - conda
         - uv
