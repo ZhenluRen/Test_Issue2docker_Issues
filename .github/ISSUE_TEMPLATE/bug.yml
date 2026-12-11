@@ -57,6 +57,7 @@ body:
         Provide any relevant information not included in your Scooby
         Report, such as installation commands, source repository URL,
         local source modifications, or additional dependencies.
+      render: text
     validations:
       required: false
 
@@ -65,6 +66,7 @@ body:
     attributes:
       label: Problem description
       description: Please provide a clear description of the issue.
+      render: text
     validations:
       required: true
 
@@ -77,6 +79,7 @@ body:
     attributes:
       label: Steps to reproduce the issue
       description: Describe the steps necessary to reproduce the issue.
+      render: text
     validations:
       required: false
 
@@ -107,24 +110,17 @@ body:
     attributes:
       label: Expected behavior
       description: Describe what you expected to happen.
-    validations:
-      required: false
-
-  - type: textarea
-    id: actual-text
-    attributes:
-      label: Actual behavior
-      description: Describe what actually happened.
+      render: text
     validations:
       required: false
 
   - type: textarea
     id: actual-output
     attributes:
-      label: Output of your script
+      label: Actual behavior and output
       description: |
-        If applicable, provide the complete error message, traceback,
-        or other relevant output.
-      render: shell
+        Describe what actually happened and provide any relevant
+        output, error messages, tracebacks, figures, or screenshots.
+        You can also attach output files or images.
     validations:
       required: false
