@@ -50,11 +50,18 @@ body:
     id: source-modified
     attributes:
       label: Have you modified the pyGIMLi source code?
-      description: If yes, please provide details in the additional environment information below.
       options:
         - "No"
         - "Yes"
         - "Not sure"
+    validations:
+      required: true
+      
+  - type: textarea
+    id: source-modifications
+    attributes:
+      label: Source code modifications
+      description: If yes, please describe your changes or attach the modified files, a patch, or a link to the modified source code.
         
   - type: textarea
     id: environment-additional
