@@ -70,7 +70,7 @@ body:
     id: installation-commands
     attributes:
       label: Installation steps
-      description: If available, provide the steps and commands used to install or update pyGIMLi, including the package sources.
+      description: Provide the installation steps if available, including the exact commands and package sources (e.g., PyPI, Conda channels, Git repositories, or local wheel files).
       placeholder: |
         conda create -n pg python=3.12
         conda activate pg
