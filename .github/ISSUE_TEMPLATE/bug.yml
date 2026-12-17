@@ -46,6 +46,16 @@ body:
         - Other
         - Unknown
 
+  - type: dropdown
+    id: source-modified
+    attributes:
+      label: Have you modified the pyGIMLi source code?
+      description: If yes, please provide details in the additional environment information below.
+      options:
+        - "No"
+        - "Yes"
+        - "Not sure"
+        
   - type: textarea
     id: environment-additional
     attributes:
